@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "canvas": "2048x2048",
+    "angle": "45-degree three-quarter view",
+    "camera_equivalent": "50mm",
+    "lighting": "natural soft studio lighting, soft shadows",
+    "background": "transparent",
+    "style": "ultra-realistic, studio food photography, premium cafe presentation"
+  },
+  "negative_prompt": "no plate, no table, no hands, no packaging, no text, no logos, no watermark, no decorations, avoid herbs unless part of ingredient, avoid extra objects",
+  "breads": {
+    "white-bottom.png": "White panini bottom half, interior crumb visible, lightly toasted, centered, 45-degree angle, transparent background, 2048x2048, soft studio shadow, high-detail, photorealistic",
+    "white-top.png": "White panini top half, underside visible, golden crust, centered, separated from bottom, 45-degree angle, transparent background, 2048x2048, soft studio shadow, photorealistic",
+    "brown-bottom.png": "Whole wheat panini bottom half, rustic crumb, toasted edges, centered, 45-degree angle, transparent background, soft studio shadow, photorealistic",
+    "brown-top.png": "Whole wheat panini top half, underside visible, seeded crust, centered, 45-degree angle, transparent background, soft studio shadow, photorealistic",
+    "bagel-bottom.png": "Bagel bottom half, inner crumb visible, toasted, centered, 45-degree angle, transparent background, soft shadow, photorealistic",
+    "bagel-top.png": "Bagel top half, glossed crust, separated, centered, 45-degree angle, transparent background, soft shadow, photorealistic",
+    "sourdough-bottom.png": "Sourdough bottom half, open crumb, rustic crust, centered, 45-degree angle, transparent background, soft shadow, photorealistic",
+    "sourdough-top.png": "Sourdough top half, crust visible, separated, centered, 45-degree angle, transparent background, soft shadow, photorealistic"
+  },
+  "sauces": {
+    "mayonnaise.png": "Thin spread of mayonnaise layer, transparent PNG, spread naturally to sandwich footprint, center, no bread visible, 45-degree view, soft specular highlights, photorealistic",
+    "spicy-mayo.png": "Spicy mayo layer (light orange), spread thin across sandwich footprint, transparent PNG, 45-degree angle, realistic gloss, photorealistic",
+    "caesar.png": "Caesar dressing layer, creamy texture, transparent PNG, naturally spread, 45-degree angle, photorealistic",
+    "olive-tapenade.png": "Black olive tapenade smear, dark textured spread, transparent PNG, 45-degree angle, photorealistic"
+  },
+  "fillings": {
+    "grilled-chicken.png": "Sliced grilled chicken breast layer, even coverage, slight char marks, centered, 45-degree angle, transparent background, photorealistic",
+    "smoked-turkey.png": "Thinly sliced smoked turkey layer, slightly folded, even coverage, centered, 45-degree angle, transparent background, photorealistic",
+    "roast-beef.png": "Thinly sliced roast beef layer, slightly ruffled, even coverage, centered, 45-degree angle, transparent background, photorealistic",
+    "smoked-salmon.png": "Smoked salmon slices layer, glossy, even coverage, centered, 45-degree angle, transparent background, photorealistic"
+  },
+  "cheese": {
+    "mozzarella.png": "Fresh mozzarella slices layer, centered, even coverage, transparent background, 45-degree angle, photorealistic",
+    "american.png": "American cheese slice layer, slightly melted edges, centered, transparent background, 45-degree angle, photorealistic",
+    "cream-cheese.png": "Smooth cream cheese spread layer, transparent PNG, even, centered, 45-degree angle, photorealistic"
+  },
+  "vegetables": {
+    "lettuce.png": "Single centered crisp lettuce leaf or small stack of leaves, fits sandwich footprint, transparent background, 45-degree angle, photorealistic",
+    "tomato.png": "Tomato slices layer (2-3 slices), centered, even coverage, transparent background, 45-degree angle, photorealistic",
+    "pickled-cucumber.png": "Pickled cucumber slices layer, centered, even coverage, transparent background, 45-degree angle, photorealistic",
+    "black-olives.png": "Sliced black olives layer, centered, even coverage, transparent background, 45-degree angle, photorealistic"
+  }
+}

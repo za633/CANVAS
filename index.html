@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="canvas.css">
+  <title>CANVAS Coffee</title>
+</head>
+<body class="page">
+
+<!-- MENU BUTTON (هامبرجر) -->
+<button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay"></div>
+
+<!-- SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+  <img class="logo" src="canvas.png" alt="CANVAS Coffee">
+  <nav>
+    <a href="index.html" class="link" data-i18n="Menu" data-original="Menu">Menu</a>
+    <a href="about.html" class="link" data-i18n="About" data-original="About">About</a>
+  </nav>
+  <button class="lang-toggle" type="button" id="langToggle" aria-label="Toggle language"></button>
+</aside>
+
+<main class="container menu-page">
+  <h1 class="menu-title" data-i18n="Our Signature Menu" data-original="Our Signature Menu">Our Signature Menu</h1>
+  <p data-i18n="Handcrafted drinks and bites, each made with passion and premium ingredients." data-original="Handcrafted drinks and bites, each made with passion and premium ingredients.">Handcrafted drinks and bites, each made with passion and premium ingredients.</p>
+
+  <div class="category-nav">
+    <button class="category-filter-btn active" data-category="All" data-i18n="All" data-original="All">All</button>
+    <button class="category-filter-btn" data-category="Hot Drinks" data-i18n="Hot Drinks" data-original="Hot Drinks">Hot Drinks</button>
+    <button class="category-filter-btn" data-category="Cold Drinks" data-i18n="Cold Drinks" data-original="Cold Drinks">Cold Drinks</button>
+    <button class="category-filter-btn" data-category="Sandwiches" data-i18n="Sandwiches" data-original="Sandwiches">Sandwiches</button>
+    <button class="category-filter-btn" data-category="Make Your Own" data-i18n="Make Your Own" data-original="Make Your Own">Make Your Own</button>
+    <button class="category-filter-btn" data-category="Salads" data-i18n="Salads" data-original="Salads">Salads</button>
+    <button class="category-filter-btn" data-category="Bakery" data-i18n="Bakery" data-original="Bakery">Bakery</button>
+    <button class="category-filter-btn" data-category="Desserts" data-i18n="Desserts" data-original="Desserts">Desserts</button>
+  </div>
+
+  <!-- Make Your Own category will be inserted inside the normal menu flow -->
+
+  <div class="menu-grid">
+
+    <!-- ===== HOT DRINKS SECTION ===== -->
+    <div class="menu-category-header" data-menu-category="Hot Drinks" data-i18n="Hot Drinks" data-original="Hot Drinks">HOT DRINKS</div>
+
+    <div class="menu-card" data-menu-category="Hot Drinks">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80" alt="Espresso">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Espresso" data-original="Espresso">Espresso</h3>
+        <p data-i18n="Rich, bold and tasty espresso shot." data-original="Rich, bold and tasty espresso shot.">Rich, bold and tasty espresso shot.</p>
+        <div class="nutrition-badge">
+          <span class="calories" data-i18n="Calories" data-original="Calories">Calories:</span> 5
+          <span class="macro">P: 0g</span>
+          <span class="macro">C: 1g</span>
+          <span class="macro">F: 0g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">45 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Hot Drinks">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=900&q=80" alt="Latte">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Latte" data-original="Latte">Latte</h3>
+        <p data-i18n="Smooth espresso with steamed milk and a light foam." data-original="Smooth espresso with steamed milk and a light foam.">Smooth espresso with steamed milk and a light foam.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 190
+          <span class="macro">P: 13g</span>
+          <span class="macro">C: 17g</span>
+          <span class="macro">F: 4g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">55 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Hot Drinks">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1511920173992-6b5ef414f1fd?auto=format&fit=crop&w=900&q=80" alt="Cappuccino">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Cappuccino" data-original="Cappuccino">Cappuccino</h3>
+        <p data-i18n="Perfect balance of espresso, steamed milk, and thick foam." data-original="Perfect balance of espresso, steamed milk, and thick foam.">Perfect balance of espresso, steamed milk, and thick foam.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 150
+          <span class="macro">P: 10g</span>
+          <span class="macro">C: 12g</span>
+          <span class="macro">F: 3g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">55 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Hot Drinks">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Americano">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Americano" data-original="Americano">Americano</h3>
+        <p data-i18n="Espresso with hot water for a smooth, full-bodied taste." data-original="Espresso with hot water for a smooth, full-bodied taste.">Espresso with hot water for a smooth, full-bodied taste.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 15
+          <span class="macro">P: 1g</span>
+          <span class="macro">C: 2g</span>
+          <span class="macro">F: 0g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">45 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Hot Drinks">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="Mocha">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Mocha" data-original="Mocha">Mocha</h3>
+        <p data-i18n="Espresso with chocolate syrup and steamed milk, topped with whipped cream." data-original="Espresso with chocolate syrup and steamed milk, topped with whipped cream.">Espresso with chocolate syrup and steamed milk, topped with whipped cream.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 310
+          <span class="macro">P: 12g</span>
+          <span class="macro">C: 38g</span>
+          <span class="macro">F: 9g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">60 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== COLD DRINKS SECTION ===== -->
+    <div class="menu-category-header" data-menu-category="Cold Drinks" data-i18n="Cold Drinks" data-original="Cold Drinks">COLD DRINKS</div>
+
+    <div class="menu-card" data-menu-category="Cold Drinks">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1521302080430-1b9d92fae3a6?auto=format&fit=crop&w=900&q=80" alt="Cold Brew">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Cold Brew" data-original="Cold Brew">Cold Brew</h3>
+        <p data-i18n="Slow-steeped cold brew coffee, smooth and less acidic." data-original="Slow-steeped cold brew coffee, smooth and less acidic.">Slow-steeped cold brew coffee, smooth and less acidic.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 20
+          <span class="macro">P: 1g</span>
+          <span class="macro">C: 3g</span>
+          <span class="macro">F: 0g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">60 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Cold Drinks">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80" alt="Iced Latte">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Iced Latte" data-original="Iced Latte">Iced Latte</h3>
+        <p data-i18n="Espresso over ice with chilled milk." data-original="Espresso over ice with chilled milk.">Espresso over ice with chilled milk.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 170
+          <span class="macro">P: 12g</span>
+          <span class="macro">C: 15g</span>
+          <span class="macro">F: 3g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">60 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Cold Drinks">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1521302200283-13f73f3d54cc?auto=format&fit=crop&w=900&q=80" alt="Iced Americano">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Iced Americano" data-original="Iced Americano">Iced Americano</h3>
+        <p data-i18n="Espresso over ice with cold water." data-original="Espresso over ice with cold water.">Espresso over ice with cold water.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 10
+          <span class="macro">P: 1g</span>
+          <span class="macro">C: 1g</span>
+          <span class="macro">F: 0g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">50 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Cold Drinks">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1532635247-8a01b4daf349?auto=format&fit=crop&w=900&q=80" alt="Frappe">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Frappe" data-original="Frappe">Frappe</h3>
+        <p data-i18n="Blended iced coffee with milk and a touch of sweetness." data-original="Blended iced coffee with milk and a touch of sweetness.">Blended iced coffee with milk and a touch of sweetness.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 240
+          <span class="macro">P: 8g</span>
+          <span class="macro">C: 32g</span>
+          <span class="macro">F: 6g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">65 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Cold Drinks">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=900&q=80" alt="Iced Matcha Latte">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Iced Matcha Latte" data-original="Iced Matcha Latte">Iced Matcha Latte</h3>
+        <p data-i18n="Matcha green tea with chilled milk over ice." data-original="Matcha green tea with chilled milk over ice.">Matcha green tea with chilled milk over ice.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 140
+          <span class="macro">P: 9g</span>
+          <span class="macro">C: 12g</span>
+          <span class="macro">F: 3g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">65 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Cold Drinks">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=900&q=80" alt="Lemonade">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Lemonade" data-original="Lemonade">Lemonade</h3>
+        <p data-i18n="Freshly squeezed lemonade with a mint twist." data-original="Freshly squeezed lemonade with a mint twist.">Freshly squeezed lemonade with a mint twist.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 95
+          <span class="macro">P: 0g</span>
+          <span class="macro">C: 25g</span>
+          <span class="macro">F: 0g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">40 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SANDWICHES SECTION ===== -->
+    <div class="menu-category-header" data-menu-category="Sandwiches" data-i18n="Sandwiches" data-original="Sandwiches">SANDWICHES</div>
+
+    <div class="menu-card" data-menu-category="Sandwiches">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1604908177522-04ed4f43203e?auto=format&fit=crop&w=900&q=80" alt="Turkey & Avocado Sandwich">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Turkey & Avocado Sandwich" data-original="Turkey & Avocado Sandwich">Turkey & Avocado Sandwich</h3>
+        <p data-i18n="Roasted turkey, avocado, lettuce, and tomato on multigrain bread." data-original="Roasted turkey, avocado, lettuce, and tomato on multigrain bread.">Roasted turkey, avocado, lettuce, and tomato on multigrain bread.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 380
+          <span class="macro">P: 28g</span>
+          <span class="macro">C: 35g</span>
+          <span class="macro">F: 14g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">95 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Sandwiches">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=80" alt="Chicken Pesto Panini">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Chicken Pesto Panini" data-original="Chicken Pesto Panini">Chicken Pesto Panini</h3>
+        <p data-i18n="Grilled chicken, basil pesto, mozzarella, and sun-dried tomatoes." data-original="Grilled chicken, basil pesto, mozzarella, and sun-dried tomatoes.">Grilled chicken, basil pesto, mozzarella, and sun-dried tomatoes.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 420
+          <span class="macro">P: 32g</span>
+          <span class="macro">C: 38g</span>
+          <span class="macro">F: 16g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">100 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Sandwiches">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80" alt="Veggie Club">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Veggie Club" data-original="Veggie Club">Veggie Club</h3>
+        <p data-i18n="Grilled vegetables, hummus, sprouts, and greens on focaccia." data-original="Grilled vegetables, hummus, sprouts, and greens on focaccia.">Grilled vegetables, hummus, sprouts, and greens on focaccia.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 310
+          <span class="macro">P: 14g</span>
+          <span class="macro">C: 42g</span>
+          <span class="macro">F: 10g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">85 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Sandwiches">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Tuna Melt">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Tuna Melt" data-original="Tuna Melt">Tuna Melt</h3>
+        <p data-i18n="Tuna salad with cheddar, grilled to perfection." data-original="Tuna salad with cheddar, grilled to perfection.">Tuna salad with cheddar, grilled to perfection.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 420
+          <span class="macro">P: 35g</span>
+          <span class="macro">C: 32g</span>
+          <span class="macro">F: 18g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">90 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== MAKE YOUR OWN SECTION (two cards: builder + preview) ===== -->
+    <div class="menu-category-header" data-menu-category="Make Your Own" data-i18n="Make Your Own" data-original="Make Your Own">MAKE YOUR OWN</div>
+
+    <div class="make-your-own-row" data-menu-category="Make Your Own">
+      <!-- Builder card (standard menu-card) -->
+      <div class="menu-card" data-menu-category="Make Your Own">
+        <div class="card-image"></div>
+        <div class="card-info">
+          <h3 data-i18n="Make Your Own" data-original="Make Your Own">Make Your Own</h3>
+          <form class="builder-controls" id="builderControls">
+            <fieldset class="control-group">
+              <legend data-i18n="Bread">Bread</legend>
+              <label><input type="radio" name="bread" value="white" checked> <span data-i18n="White Panini">White Panini</span></label>
+              <label><input type="radio" name="bread" value="brown"> <span data-i18n="Brown Panini">Brown Panini</span></label>
+              <label><input type="radio" name="bread" value="bagel"> <span data-i18n="Bagel">Bagel</span></label>
+              <label><input type="radio" name="bread" value="sourdough"> <span data-i18n="Sourdough">Sourdough</span></label>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend data-i18n="Sauce">Sauce</legend>
+              <label><input type="radio" name="sauce" value=""> <span data-i18n="None">None</span></label>
+              <label><input type="radio" name="sauce" value="mayonnaise"> <span data-i18n="Mayonnaise">Mayonnaise</span></label>
+              <label><input type="radio" name="sauce" value="spicy-mayo"> <span data-i18n="Spicy Mayo">Spicy Mayo</span></label>
+              <label><input type="radio" name="sauce" value="caesar"> <span data-i18n="Caesar Dressing">Caesar Dressing</span></label>
+              <label><input type="radio" name="sauce" value="olive-tapenade"> <span data-i18n="Black Olive Tapenade">Black Olive Tapenade</span></label>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend data-i18n="Filling">Filling</legend>
+              <label><input type="radio" name="filling" value="grilled-chicken" checked> <span data-i18n="Grilled Chicken">Grilled Chicken</span></label>
+              <label><input type="radio" name="filling" value="smoked-turkey"> <span data-i18n="Smoked Turkey">Smoked Turkey</span></label>
+              <label><input type="radio" name="filling" value="roast-beef"> <span data-i18n="Roast Beef">Roast Beef</span></label>
+              <label><input type="radio" name="filling" value="smoked-salmon"> <span data-i18n="Smoked Salmon">Smoked Salmon</span></label>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend data-i18n="Cheese">Cheese</legend>
+              <label><input type="radio" name="cheese" value=""> <span data-i18n="None">None</span></label>
+              <label><input type="radio" name="cheese" value="mozzarella"> <span data-i18n="Mozzarella">Mozzarella</span></label>
+              <label><input type="radio" name="cheese" value="american"> <span data-i18n="American Cheese">American Cheese</span></label>
+              <label><input type="radio" name="cheese" value="cream-cheese"> <span data-i18n="Cream Cheese">Cream Cheese</span></label>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend data-i18n="Vegetables">Vegetables</legend>
+              <label><input type="checkbox" name="vegetables" value="lettuce"> <span data-i18n="Lettuce">Lettuce</span></label>
+              <label><input type="checkbox" name="vegetables" value="tomato"> <span data-i18n="Tomato">Tomato</span></label>
+              <label><input type="checkbox" name="vegetables" value="pickled-cucumber"> <span data-i18n="Pickled Cucumber">Pickled Cucumber</span></label>
+              <label><input type="checkbox" name="vegetables" value="black-olives"> <span data-i18n="Black Olives">Black Olives</span></label>
+            </fieldset>
+          </form>
+        </div>
+      </div>
+
+      <!-- Live Preview card (standard menu-card) -->
+      <div class="menu-card" data-menu-category="Make Your Own">
+        <div class="card-image"></div>
+        <div class="card-info">
+          <h3 data-i18n="Live Sandwich Preview">Live Sandwich Preview</h3>
+          <div class="preview-wrap">
+            <div id="live-sandwich-preview">
+              <div class="sandwich">
+                <img id="bread-bottom" alt="bread bottom">
+                <img id="filling-layer" alt="filling layer">
+                <img id="cheese-layer" alt="cheese layer">
+                <img id="sauce-layer" alt="sauce layer">
+                <img id="vegetables-layer" alt="vegetables layer">
+                <img id="bread-top" alt="bread top">
+              </div>
+
+              <!-- Placeholder shown before bread is selected -->
+              <div class="sandwich-placeholder" aria-hidden="false">
+                <div class="placeholder-illustration" aria-hidden="true"></div>
+                <p class="placeholder-text">Choose your bread to start building your sandwich.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SALADS SECTION ===== -->
+    <div class="menu-category-header" data-menu-category="Salads" data-i18n="Salads" data-original="Salads">SALADS</div>
+
+    <div class="menu-card" data-menu-category="Salads">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80" alt="Caesar Salad">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Caesar Salad" data-original="Caesar Salad">Caesar Salad</h3>
+        <p data-i18n="Crisp romaine, parmesan, croutons, and creamy Caesar dressing." data-original="Crisp romaine, parmesan, croutons, and creamy Caesar dressing.">Crisp romaine, parmesan, croutons, and creamy Caesar dressing.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 290
+          <span class="macro">P: 18g</span>
+          <span class="macro">C: 24g</span>
+          <span class="macro">F: 14g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">75 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Salads">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1506417069540-2d780d1f3efb?auto=format&fit=crop&w=900&q=80" alt="Greek Salad">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Greek Salad" data-original="Greek Salad">Greek Salad</h3>
+        <p data-i18n="Cucumber, tomato, olives, feta, and red onion with vinaigrette." data-original="Cucumber, tomato, olives, feta, and red onion with vinaigrette.">Cucumber, tomato, olives, feta, and red onion with vinaigrette.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 220
+          <span class="macro">P: 12g</span>
+          <span class="macro">C: 18g</span>
+          <span class="macro">F: 12g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">70 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Salads">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80" alt="Quinoa & Kale Salad">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Quinoa & Kale Salad" data-original="Quinoa & Kale Salad">Quinoa & Kale Salad</h3>
+        <p data-i18n="Quinoa, kale, cherry tomatoes, almonds, and lemon dressing." data-original="Quinoa, kale, cherry tomatoes, almonds, and lemon dressing.">Quinoa, kale, cherry tomatoes, almonds, and lemon dressing.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 280
+          <span class="macro">P: 14g</span>
+          <span class="macro">C: 32g</span>
+          <span class="macro">F: 12g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">80 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== BAKERY SECTION ===== -->
+    <div class="menu-category-header" data-menu-category="Bakery" data-i18n="Bakery" data-original="Bakery">BAKERY</div>
+
+    <div class="menu-card" data-menu-category="Bakery">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80" alt="Croissant">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Croissant" data-original="Croissant">Croissant</h3>
+        <p data-i18n="Buttery, flaky French croissant baked fresh daily." data-original="Buttery, flaky French croissant baked fresh daily.">Buttery, flaky French croissant baked fresh daily.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 210
+          <span class="macro">P: 5g</span>
+          <span class="macro">C: 22g</span>
+          <span class="macro">F: 11g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">35 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Bakery">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=900&q=80" alt="Chocolate Muffin">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Chocolate Muffin" data-original="Chocolate Muffin">Chocolate Muffin</h3>
+        <p data-i18n="Rich chocolate muffin with a soft, moist center." data-original="Rich chocolate muffin with a soft, moist center.">Rich chocolate muffin with a soft, moist center.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 280
+          <span class="macro">P: 4g</span>
+          <span class="macro">C: 36g</span>
+          <span class="macro">F: 13g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">30 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Bakery">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1545959570-a8c3f5d0b0a8?w=500" alt="Blueberry Scone">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Blueberry Scone" data-original="Blueberry Scone">Blueberry Scone</h3>
+        <p data-i18n="Classic scone with juicy blueberries and a crumbly top." data-original="Classic scone with juicy blueberries and a crumbly top.">Classic scone with juicy blueberries and a crumbly top.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 240
+          <span class="macro">P: 5g</span>
+          <span class="macro">C: 32g</span>
+          <span class="macro">F: 10g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">30 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Bakery">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=500" alt="Cinnamon Roll">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Cinnamon Roll" data-original="Cinnamon Roll">Cinnamon Roll</h3>
+        <p data-i18n="Warm, gooey cinnamon roll with cream cheese icing." data-original="Warm, gooey cinnamon roll with cream cheese icing.">Warm, gooey cinnamon roll with cream cheese icing.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 340
+          <span class="macro">P: 6g</span>
+          <span class="macro">C: 45g</span>
+          <span class="macro">F: 15g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">35 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== DESSERTS SECTION ===== -->
+    <div class="menu-category-header" data-menu-category="Desserts" data-i18n="Desserts" data-original="Desserts">DESSERTS</div>
+
+    <div class="menu-card" data-menu-category="Desserts">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=500" alt="Cheesecake">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Cheesecake" data-original="Cheesecake">Cheesecake</h3>
+        <p data-i18n="Creamy New York-style cheesecake with berry topping." data-original="Creamy New York-style cheesecake with berry topping.">Creamy New York-style cheesecake with berry topping.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 380
+          <span class="macro">P: 8g</span>
+          <span class="macro">C: 42g</span>
+          <span class="macro">F: 20g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">60 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Desserts">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500" alt="Brownie">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Brownie" data-original="Brownie">Brownie</h3>
+        <p data-i18n="Fudgy chocolate brownie with walnuts." data-original="Fudgy chocolate brownie with walnuts.">Fudgy chocolate brownie with walnuts.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 320
+          <span class="macro">P: 5g</span>
+          <span class="macro">C: 38g</span>
+          <span class="macro">F: 17g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">40 EGP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card" data-menu-category="Desserts">
+      <div class="card-image">
+        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500" alt="Fruit Tart">
+      </div>
+      <div class="card-info">
+        <h3 data-i18n="Fruit Tart" data-original="Fruit Tart">Fruit Tart</h3>
+        <p data-i18n="Buttery tart shell filled with pastry cream and fresh fruit." data-original="Buttery tart shell filled with pastry cream and fresh fruit.">Buttery tart shell filled with pastry cream and fresh fruit.</p>
+        <div class="nutrition-badge">
+          <span class="calories">Calories:</span> 280
+          <span class="macro">P: 4g</span>
+          <span class="macro">C: 35g</span>
+          <span class="macro">F: 14g</span>
+        </div>
+        <div class="card-footer">
+          <span class="price">50 EGP</span>
+        </div>
+      </div>
+    </div>
+
+  </div> <!-- end menu-grid -->
+
+  <footer class="footer">
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3 data-i18n="CANVAS Coffee" data-original="CANVAS Coffee">CANVAS Coffee</h3>
+      <p data-i18n="Every Cup Is A Canvas" data-original="Every Cup Is A Canvas">Every Cup Is A Canvas</p>
+    </div>
+    <div class="footer-section">
+      <h4 data-i18n="Contact" data-original="Contact">Contact</h4>
+      <li><a href="mailto:breathcaferestaurant@gmail.com" data-i18n="Email Us" data-original="Email Us">Email Us</a></li>
+      <p data-i18n="Phone: +20 1111 940 967" data-original="Phone: +20 1111 940 967">Phone: +20 1111 940 967</p>
+      <p data-i18n="Hours: Open Daily 7AM-1AM" data-original="Hours: Open Daily 7AM-1AM">Hours: Open Daily 7AM-1AM</p>
+    </div>
+    <div class="footer-section">
+      <h4 data-i18n="Follow Us" data-original="Follow Us">Follow Us</h4>
+      <div class="social-links">
+        <a href="https://www.facebook.com/share/1CRgSjJYHR/" data-i18n="Facebook" data-original="Facebook">Facebook</a> |
+        <a href="https://www.instagram.com/breath_cafe.restaurant?igsh=MW13MGFoYXNiMWhpbw==" data-i18n="Instagram" data-original="Instagram">Instagram</a> |
+        <a href="#" data-i18n="Twitter" data-original="Twitter">Twitter</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p data-i18n="© 2026 CANVAS Coffee. All rights reserved." data-original="© 2026 CANVAS Coffee. All rights reserved.">&copy; 2026 CANVAS Coffee. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ربط ملف JavaScript الخارجي -->
+<script src="bhw.js"></script>
+</body>
+</html>
